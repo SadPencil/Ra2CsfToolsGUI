@@ -232,7 +232,7 @@ namespace Ra2CsfToolsGUI
 
         private CsfFile GeneralLoadCsfIniFile(string filepath)
         {
-            string fileext = Path.GetExtension(filepath);
+            string fileext = Path.GetExtension(filepath).ToLowerInvariant();
             switch (fileext)
             {
                 case ".csf":
